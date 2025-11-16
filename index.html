@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Миран — Портфолио</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Миран</h1>
+      <nav class="tabs" role="tablist" aria-label="Навигация по сайту">
+        <button role="tab" aria-selected="true" aria-controls="home" id="tab-home">Главная</button>
+        <button role="tab" aria-selected="false" aria-controls="about" id="tab-about">Обо мне</button>
+        <button role="tab" aria-selected="false" aria-controls="portfolio" id="tab-portfolio">Портфолио</button>
+        <button role="tab" aria-selected="false" aria-controls="contact" id="tab-contact">Контакты</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="home" role="tabpanel" aria-labelledby="tab-home" class="tab-panel active">
+      <h2>Привет — я Миран</h2>
+      <p>Добро пожаловать на мою персональную страницу. Здесь собраны мои работы, навыки и способы связаться со мной.</p>
+      <div class="quick-cards">
+        <article>
+          <h3>Режиссёр и сценарист</h3>
+          <p>Работаю с драматургией, кино и театром. Пишу сценарии и ставлю сцены.</p>
+        </article>
+        <article>
+          <h3>Актёр и автор</h3>
+          <p>Участвую в проектах и пишу книги. Люблю экспериментальные формы.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" role="tabpanel" aria-labelledby="tab-about" class="tab-panel" hidden>
+      <h2>Обо мне</h2>
+      <p><strong>Миран</strong> — начинающий режиссёр, актёр и сценарист. Учится в Казахской Национальной Академии Искусств имени Т. Жургенова.</p>
+      <h3>Навыки</h3>
+      <ul>
+        <li>Сценарное мастерство: драматургия, структура, персонажи</li>
+        <li>Режиссура: работа с актёрами, визуальное решение сцены</li>
+        <li>Актёрское мастерство</li>
+        <li>Писательские навыки: тексты, рассказы, романы</li>
+      </ul>
+      <h3>Цели</h3>
+      <p>Развивать авторские проекты, сотрудничать с театрами и киноплощадками, издавать книги.</p>
+    </section>
+
+    <section id="portfolio" role="tabpanel" aria-labelledby="tab-portfolio" class="tab-panel" hidden>
+      <h2>Портфолио</h2>
+      <p>Ниже — примеры проектов (здесь можно добавить ссылки на видео, постеры, описания проектов).</p>
+      <div class="projects">
+        <article class="project">
+          <h4>Проект «Тишина и мешки»</h4>
+          <p>Эпизод 1 — завязка: атмосферная сцена похищения и напряжение в пустом офисе.</p>
+        </article>
+        <article class="project">
+          <h4>Сценарий «Исчезновение»</h4>
+          <p>Короткометражный сценарий с мистическим подтекстом и психологическим накалом.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" role="tabpanel" aria-labelledby="tab-contact" class="tab-panel" hidden>
+      <h2>Контакты</h2>
+      <p>Напишите мне: <a href="mailto:example@example.com">example@example.com</a></p>
+      <p>Или используйте форму ниже:</p>
+      <form class="contact-form" action="mailto:example@example.com" method="post" enctype="text/plain">
+        <label>Ваше имя<br><input name="name" placeholder="Имя"></label><br>
+        <label>Сообщение<br><textarea name="message" rows="4" placeholder="Текст сообщения"></textarea></label><br>
+        <button type="submit">Отправить</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Миран — все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
